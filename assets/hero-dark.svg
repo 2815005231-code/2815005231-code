@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="310" viewBox="0 0 940 310" role="img" aria-label="Clark — AI Application &amp; Automation">
+  <defs>
+    <clipPath id="hero-clip-dark">
+      <rect x="0" y="0" width="940" height="310" rx="2"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#hero-clip-dark)">
+    <!-- Canvas -->
+    <rect x="0" y="0" width="940" height="310" fill="#111214"/>
+    <!-- Faint radial topology background motif -->
+    <g stroke="#f4f3ee" stroke-opacity="0.10" fill="none" stroke-width="1">
+  <circle cx="842" cy="134" r="36"/>
+  <circle cx="842" cy="134" r="74" stroke-dasharray="3 4"/>
+  <circle cx="842" cy="134" r="112"/>
+  <circle cx="842" cy="134" r="148" stroke-dasharray="2 5"/>
+  <line x1="842" y1="134" x2="732" y2="102"/>
+  <line x1="842" y1="134" x2="760" y2="178"/>
+  <line x1="842" y1="134" x2="816" y2="66"/>
+  <line x1="842" y1="134" x2="884" y2="82"/>
+  <line x1="842" y1="134" x2="930" y2="116"/>
+  <line x1="842" y1="134" x2="918" y2="180"/>
+  <line x1="842" y1="134" x2="854" y2="206"/>
+  <line x1="842" y1="134" x2="794" y2="204"/>
+  <line x1="842" y1="134" x2="968" y2="150"/>
+  <line x1="842" y1="134" x2="702" y2="148"/>
+  <line x1="732" y1="102" x2="816" y2="66"/>
+  <line x1="816" y1="66" x2="884" y2="82"/>
+  <line x1="884" y1="82" x2="930" y2="116"/>
+  <line x1="930" y1="116" x2="918" y2="180"/>
+  <line x1="918" y1="180" x2="854" y2="206"/>
+  <line x1="854" y1="206" x2="794" y2="204"/>
+  <line x1="794" y1="204" x2="760" y2="178"/>
+  <line x1="760" y1="178" x2="732" y2="102"/>
+  <line x1="930" y1="116" x2="968" y2="150"/>
+  <line x1="732" y1="102" x2="702" y2="148"/>
+  <circle cx="842" cy="134" r="5" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="732" cy="102" r="3.0" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="760" cy="178" r="2.5" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="816" cy="66" r="2.5" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="884" cy="82" r="3.0" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="930" cy="116" r="2.5" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="918" cy="180" r="3.0" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="854" cy="206" r="2.5" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="794" cy="204" r="2.0" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="968" cy="150" r="2.0" fill="#f4f3ee" fill-opacity="0.10"/>
+  <circle cx="702" cy="148" r="2.0" fill="#f4f3ee" fill-opacity="0.10"/>
+</g>
+    <!-- Top eyebrow bar -->
+    <text x="40" y="42" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#82827b">CLARK  //  AI APPLICATION &amp; AUTOMATION  ·  SHENZHEN</text>
+    <circle cx="766" cy="38" r="3.5" fill="#4cc38a"/>
+    <text x="777" y="42" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="11.5" letter-spacing="0.8" fill="#b4b3ac">2027 · AI PM / FDE</text>
+    <line x1="40" y1="58" x2="900" y2="58" stroke="#242832" stroke-width="1"/>
+
+    <!-- Hero Title & Subtitle -->
+    <text x="40" y="114" font-family="Georgia, 'Songti SC', 'STZhongsong', 'SimSun', serif" font-size="44" font-weight="600" letter-spacing="-0.8" fill="#f4f3ee">Clark</text>
+    <line x1="176" y1="84" x2="176" y2="116" stroke="#2b2f38" stroke-width="1"/>
+    <text x="196" y="108" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#b4b3ac">AI 应用落地 × 确定性自动化工程</text>
+
+    <!-- Value proposition -->
+    <text x="40" y="149" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="14.5" fill="#b4b3ac">把大模型的概率不确定性，用确定性规则与工作流封装为可审计、低成本、可交付的业务系统。</text>
+
+    <!-- 3-Column Metrics Strip -->
+    <rect x="40" y="176" width="860" height="74" fill="#16181d" stroke="#2b2f38" stroke-width="1"/>
+    <line x1="326.5" y1="190" x2="326.5" y2="236" stroke="#242832" stroke-width="1"/>
+    <line x1="613.5" y1="190" x2="613.5" y2="236" stroke="#242832" stroke-width="1"/>
+
+    <!-- Metric 1 -->
+    <text x="64" y="210" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="24" font-weight="600" fill="#f4f3ee">04</text>
+    <text x="104" y="209" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" fill="#82827b">项</text>
+    <text x="64" y="232" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" fill="#b4b3ac">已交付核心系统（含 2 个在线 Demo）</text>
+
+    <!-- Metric 2 -->
+    <text x="351" y="210" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="24" font-weight="600" fill="#f4f3ee">0.00</text>
+    <text x="416" y="209" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.5" fill="#82827b">元</text>
+    <text x="351" y="232" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" fill="#b4b3ac">财务对账试算平衡误差（全闭合）</text>
+
+    <!-- Metric 3 -->
+    <text x="638" y="210" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="24" font-weight="600" fill="#f4f3ee">10/10</text>
+    <text x="720" y="209" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="11" letter-spacing="0.8" fill="#4cc38a">PASS</text>
+    <text x="638" y="232" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" fill="#b4b3ac">边界压力评测（浏览器现场复验）</text>
+
+    <!-- Bottom full-width obsidian keyword band -->
+    <rect x="0" y="274" width="940" height="36" fill="#1c1f26"/>
+    <line x1="0" y1="274.5" x2="940" y2="274.5" stroke="#343946" stroke-width="1"/>
+    <text x="470" y="296" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#f4f3ee">ENTERPRISE AI   <tspan fill="#5e6370">/</tspan>   DETERMINISTIC WORKFLOW   <tspan fill="#5e6370">/</tspan>   FINANCE RECONCILIATION   <tspan fill="#5e6370">/</tspan>   KNOWLEDGE DISTILLATION   <tspan fill="#5e6370">/</tspan>   EDGE PWA</text>
+  </g>
+  <!-- Outer 1px frame + corner brackets -->
+  <rect x="0.5" y="0.5" width="939" height="309" rx="2" fill="none" stroke="#2b2f38" stroke-width="1"/>
+  <path d="M 0.5 10.5 L 0.5 0.5 L 10.5 0.5 M 929.5 0.5 L 939.5 0.5 L 939.5 10.5 M 0.5 299.5 L 0.5 309.5 L 10.5 309.5 M 929.5 309.5 L 939.5 309.5 L 939.5 299.5" fill="none" stroke="#8a8f9e" stroke-opacity="0.80" stroke-width="1.5"/>
+</svg>

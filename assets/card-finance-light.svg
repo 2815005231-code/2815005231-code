@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="236" viewBox="0 0 460 236" role="img" aria-label="财务 / Excel 对账自动化 AI">
+  <rect x="0.5" y="0.5" width="459" height="235" rx="2" fill="#ffffff" stroke="#d6d5ce" stroke-width="1"/>
+  <!-- Top eyebrow -->
+  <text x="26" y="34" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="10.5" letter-spacing="0.9" fill="#6a6a62">01 · ENTERPRISE AI</text>
+  <circle cx="327.8" cy="30" r="3" fill="#1e6b3a"/><text x="432" y="34" text-anchor="end" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="10.2" letter-spacing="0.5" fill="#494944">LIVE WORKBENCH</text>
+  <line x1="26" y1="47" x2="434" y2="47" stroke="#e2e1da" stroke-width="1"/>
+
+  <!-- Mini wireframe schematic on top right -->
+  <g transform="translate(342, 62)" stroke="#141413" stroke-opacity="0.28" stroke-width="1" fill="none">
+    <rect x="0" y="0" width="88" height="62" rx="1.5" fill="#141413" fill-opacity="0.06"/>
+    <line x1="0" y1="14" x2="88" y2="14"/>
+    <line x1="28" y1="14" x2="28" y2="62"/>
+    <line x1="60" y1="14" x2="60" y2="62"/>
+    <line x1="0" y1="30" x2="88" y2="30"/>
+    <line x1="0" y1="46" x2="88" y2="46"/>
+    <circle cx="74" cy="22" r="2.2" fill="#1e6b3a" stroke="none"/>
+    <circle cx="74" cy="38" r="2.2" fill="#1e6b3a" stroke="none"/>
+    <circle cx="74" cy="54" r="2.2" fill="#3b629b" stroke="none"/>
+    <line x1="6" y1="22" x2="21" y2="22"/>
+    <line x1="6" y1="38" x2="18" y2="38"/>
+    <line x1="6" y1="54" x2="22" y2="54"/>
+    <line x1="34" y1="22" x2="53" y2="22"/>
+    <line x1="34" y1="38" x2="50" y2="38"/>
+    <line x1="34" y1="54" x2="54" y2="54"/>
+  </g>
+
+  <!-- Card Title -->
+  <text x="26" y="88" font-family="Georgia, 'Songti SC', 'STZhongsong', 'SimSun', serif" font-size="21" font-weight="600" letter-spacing="-0.3" fill="#141413">财务 / Excel 对账自动化 AI</text>
+
+  <!-- Two-line description (kept left of x=330 on line 1? Check width!) -->
+  <text x="26" y="122" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" fill="#494944">确定性规则算账 + 双模式 AI 异常归因</text>
+  <text x="26" y="144" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" fill="#494944">支持合并付款、手续费容差与行号溯源审计报告</text>
+
+  <!-- Footer bar -->
+  <rect x="1" y="186" width="458" height="49" fill="#efeee9"/>
+  <line x1="0" y1="186.5" x2="460" y2="186.5" stroke="#e2e1da" stroke-width="1"/>
+  <text x="26" y="216" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="10.8" fill="#494944">95.0% 自动核销  ·  ¥39,793 风险拦截  ·  0.00 误差</text>
+  <text x="432" y="217" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#494944">↗</text>
+
+  <!-- 8px Corner Brackets -->
+  <path d="M 0.5 8.5 L 0.5 0.5 L 8.5 0.5 M 451.5 0.5 L 459.5 0.5 L 459.5 8.5 M 0.5 227.5 L 0.5 235.5 L 8.5 235.5 M 451.5 235.5 L 459.5 235.5 L 459.5 227.5" fill="none" stroke="#141413" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>
