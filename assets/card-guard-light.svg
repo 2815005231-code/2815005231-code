@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="236" viewBox="0 0 460 236" role="img" aria-label="claude-win-guard">
+  <rect x="0.5" y="0.5" width="459" height="235" rx="2" fill="#ffffff" stroke="#d6d5ce" stroke-width="1"/>
+  <!-- Top eyebrow -->
+  <text x="26" y="34" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="10.5" letter-spacing="0.9" fill="#6a6a62">05 · AI SECURITY · POWERSHELL</text>
+  <text x="432" y="34" text-anchor="end" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="10.2" letter-spacing="0.5" fill="#6a6a62">ZERO DEPS · MIT</text>
+  <line x1="26" y1="47" x2="434" y2="47" stroke="#e2e1da" stroke-width="1"/>
+
+  <!-- Mini wireframe schematic on top right: firewall gate + port drill lines -->
+  <g transform="translate(342, 62)" stroke="#141413" stroke-opacity="0.28" stroke-width="1" fill="none">
+    <rect x="0" y="0" width="88" height="62" rx="1.5" fill="#141413" fill-opacity="0.06"/>
+    <!-- Firewall shield gate -->
+    <path d="M 44 12 L 58 17 V 31 C 58 41 51 47 44 50 C 37 47 30 41 30 31 V 17 Z" fill="#141413" fill-opacity="0.12"/>
+    <!-- 3 probe lines -->
+    <line x1="8" y1="19" x2="26" y2="19"/>
+    <line x1="8" y1="31" x2="26" y2="31"/>
+    <line x1="8" y1="43" x2="26" y2="43"/>
+    <line x1="62" y1="19" x2="78" y2="19"/>
+    <line x1="62" y1="31" x2="70" y2="31" stroke-dasharray="2 2"/>
+    <line x1="62" y1="43" x2="70" y2="43" stroke-dasharray="2 2"/>
+    <circle cx="76" cy="19" r="2.3" fill="#1e6b3a" stroke="none"/>
+    <circle cx="76" cy="31" r="2.3" fill="#c88a2b" stroke="none"/>
+    <circle cx="76" cy="43" r="2.3" fill="#3b629b" stroke="none"/>
+  </g>
+
+  <!-- Card Title -->
+  <text x="26" y="88" font-family="Georgia, 'Songti SC', 'STZhongsong', 'SimSun', serif" font-size="21" font-weight="600" letter-spacing="-0.3" fill="#141413">claude-win-guard</text>
+
+  <!-- Two-line description -->
+  <text x="26" y="122" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" fill="#494944">Windows 本地 AI 开发环境网络边界与安全加固</text>
+  <text x="26" y="144" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" fill="#494944">防火墙 Kill Switch、开机防锁死与代理黑名单</text>
+
+  <!-- Footer bar -->
+  <rect x="1" y="186" width="458" height="49" fill="#efeee9"/>
+  <line x1="0" y1="186.5" x2="460" y2="186.5" stroke="#e2e1da" stroke-width="1"/>
+  <text x="26" y="216" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="10.8" fill="#494944">4/4 实弹拦截  ·  PS 5.1 零依赖  ·  5 项可选加固</text>
+  <text x="432" y="217" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#494944">↗</text>
+
+  <!-- 8px Corner Brackets -->
+  <path d="M 0.5 8.5 L 0.5 0.5 L 8.5 0.5 M 451.5 0.5 L 459.5 0.5 L 459.5 8.5 M 0.5 227.5 L 0.5 235.5 L 8.5 235.5 M 451.5 235.5 L 459.5 235.5 L 459.5 227.5" fill="none" stroke="#141413" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>
